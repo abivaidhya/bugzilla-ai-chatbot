@@ -1,0 +1,37 @@
+# Bugzilla AI Chatbot
+
+AI-powered Bugzilla assistant using Gemini function calling.
+
+## Features
+
+- Natural language bug search
+- Gemini intent parsing
+- Bugzilla REST API integration
+- Structured orchestration layer
+- Stateless backend architecture
+
+## Tech Stack
+
+- Node.js
+- Express.js
+- Gemini 2.5 Flash
+- Axios
+- Bugzilla REST API
+
+## Example Queries
+
+- "Show me high severity Firefox bugs"
+- "Find open networking issues"
+- "Summarize bug 12345"
+
+## Architecture
+
+Frontend → Express Backend → Gemini → Bugzilla API
+
+## Future Improvements
+
+- React frontend
+- Chat history
+- Authentication
+- Streaming responses
+- Multi-agent workflows
